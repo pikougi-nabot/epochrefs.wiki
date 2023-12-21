@@ -1,4 +1,4 @@
 - commit
   - buda-base
     - owl-schema
-      - [bdrc.owl](bdrc.owl)
+      - (bdrc.owl)
