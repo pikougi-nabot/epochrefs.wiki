@@ -1,8 +1,4 @@
-- test
-  - test
-    - test
-  - test
-    - test
-- test
-  - test
-  - test
+- commit
+  - buda-base
+    - owl-schema
+      - [bdrc.owl]
